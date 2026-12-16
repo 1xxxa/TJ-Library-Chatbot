@@ -1,0 +1,68 @@
+[
+  {
+    "id": "orientation",
+    "category": "Student Lifecycle",
+    "question_en": "I am a new international student. How do I get started with the library?",
+    "question_zh": "我是新生，怎么开始使用图书馆？",
+    "answer_en": "Visit the new student homepage at https://freshman.tongji.edu.cn/fresh/#/Index , which has text, images and videos, or open it from the Library website under Reader services → New student guide. Watch the new student micro-lectures, which explain borrowing, e-resources and study spaces, and join an on-site guided tour.",
+    "answer_zh": "访问新生主页 https://freshman.tongji.edu.cn/fresh/#/Index （含图文和视频），也可从图书馆网站「读者服务」→「新生指南」进入。可观看新生微课，了解借阅、电子资源和学习空间，也可参加现场导览。",
+    "keywords": ["new student", "freshman", "orientation", "tour", "guide", "新生", "入学", "导览", "微课", "第一周"],
+    "source": "§7.1 New student orientation",
+    "related": ["entry-nondegree", "training", "hours-regular"]
+  },
+  {
+    "id": "remote-study",
+    "category": "Student Lifecycle",
+    "question_en": "I am studying off campus or back home. Can I still use the library?",
+    "question_zh": "在校外或回国后还能用图书馆资源吗？",
+    "answer_en": "Yes. For off-campus database access use the University VPN (download the client and read the instructions at https://nic.tongji.edu.cn/9718/list.htm, or call 021-65989006), or use databases that support CARSI, which needs no VPN and works well after you return home. Sign in with your campus card account and password. From a distance you can renew books in My Library from 10 days before the due date, and place cross-campus requests in My Library through the OPAC.",
+    "answer_zh": "可以。校外访问数据库请使用学校 VPN（下载客户端并按 https://nic.tongji.edu.cn/9718/list.htm 说明配置，或致电 021-65989006），也可使用支持 CARSI 的数据库，CARSI 无需 VPN，回国后也能用。用校园卡账号和密码登录。远程操作可在到期前 10 天起在「我的图书馆」续借，并通过 OPAC 在「我的图书馆」提交跨校区预约。",
+    "keywords": ["remote study", "study abroad", "back home", "online", "from home", "远程", "回国", "校外", "线上"],
+    "source": "§7.2 Remote study",
+    "related": ["vpn", "carsi", "unified-auth-trouble"]
+  },
+  {
+    "id": "graduation-clearance",
+    "category": "Student Lifecycle",
+    "question_en": "How do I clear my library account before graduation or leaving?",
+    "question_zh": "毕业或离校前怎么办理图书馆清账？",
+    "answer_en": "This applies to graduation, leaving your job or the University, the end of an exchange, and also suspension, withdrawal or departure from China. Return all books, including books from school branch libraries, and check that you have no unresolved overdue records. Sign in to the University departure system and complete the Library clearance online. If the system shows a problem, take your campus card to any campus information desk. If you do not clear your account you cannot complete the departure process or your graduation formalities. Clear your account two weeks before you leave.",
+    "answer_zh": "适用于毕业、离职或离校、交流结束，以及休学、退学和离境。请归还所有图书（含院系资料室图书），确认没有未处理的超期记录；登录学校离校系统在线办理图书馆清账。系统显示异常时，携带校园卡到任一校区服务台处理。未完成清账将无法办理离校手续和毕业手续。建议离校前两周完成清账。",
+    "keywords": ["graduation", "clearance", "leave university", "departure", "return all books", "毕业", "离校", "清账", "注销"],
+    "source": "§7.3 Graduation and departure",
+    "related": ["lost-book", "overdue", "unresolved-issues"]
+  },
+  {
+    "id": "unresolved-issues",
+    "category": "Student Lifecycle",
+    "question_en": "I have an account or system problem. What should I do?",
+    "question_zh": "我的账户或系统有问题，怎么办？",
+    "answer_en": "Take your campus card to any campus information desk and staff will check your record and tell you what to do. If your account is not cleared, you cannot complete the departure process or finish your graduation formalities.",
+    "answer_zh": "请携带校园卡到任一校区服务台，工作人员会核查记录并告知处理方式。账户未清将无法办理离校手续和毕业手续。",
+    "keywords": ["problem", "unresolved", "blocked account", "appeal", "问题", "没解决", "账户异常", "申诉", "咨询"],
+    "source": "§7.4 Unresolved issues",
+    "related": ["overdue", "lost-book", "graduation-clearance"]
+  },
+  {
+    "id": "contacts-desks",
+    "category": "Contacts",
+    "question_en": "How do I contact the library?",
+    "question_zh": "怎么联系图书馆？",
+    "answer_en": "Campus information desks: Siping Road 021-65983994; Jiading 021-69589455; Huxi 021-51030087; Hubei 021-66283862; German Library 021-65985179. All desks are in the ground-floor lobby of each campus library. The Chinese homepage is https://www.lib.tongji.edu.cn/ and the English homepage is https://www.lib.tongji.edu.cn/index.php?classid=12750 .",
+    "answer_zh": "各校区服务台电话：四平路 021-65983994；嘉定 021-69589455；沪西 021-51030087；沪北 021-66283862；德文图书馆 021-65985179，均位于各校区图书馆一楼大厅。中文主页 https://www.lib.tongji.edu.cn/ ，英文主页 https://www.lib.tongji.edu.cn/index.php?classid=12750 。",
+    "keywords": ["contact", "phone", "email", "website", "homepage", "联系", "电话", "邮箱", "官网"],
+    "source": "§7.5 Contacts",
+    "related": ["contacts-specific", "reference-desks"]
+  },
+  {
+    "id": "contacts-specific",
+    "category": "Contacts",
+    "question_en": "Who do I call about VPN, campus card or system problems?",
+    "question_zh": "VPN、校园卡、系统问题分别找谁？",
+    "answer_en": "Interlibrary loan and document delivery: 021-69585302, 06666559@tongji.edu.cn, Room 106, Jiading Campus Library. University VPN: 021-65989006. Unified identity authentication and system problems: System Management Department, 021-65982732. Campus card help and lost cards: 021-65983303 (Xu, Information Office); lost cards also 65976561 or 65976562 (24-hour voicemail); platform https://yikatong.tongji.edu.cn . Subject librarians: Library website, Research support → Subject services.",
+    "answer_zh": "馆际互借与文献传递：021-69585302、06666559@tongji.edu.cn、嘉定校区图书馆 106 室。学校 VPN：021-65989006。统一身份认证与系统问题：系统管理部门 021-65982732。校园卡办理与挂失：021-65983303（信息化办公室徐老师）；挂失另可拨打 65976561 或 65976562（24 小时语音留言）；平台 https://yikatong.tongji.edu.cn 。学科馆员：图书馆网站「科研支持」→「学科服务」。",
+    "keywords": ["vpn phone", "campus card", "lost card", "system problem", "who to call", "校园卡", "挂失", "系统故障", "找谁"],
+    "source": "§7.5 Contacts for specific matters",
+    "related": ["vpn", "unified-auth-trouble", "ill-request"]
+  }
+]

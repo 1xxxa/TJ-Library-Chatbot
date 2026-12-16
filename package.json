@@ -1,0 +1,11 @@
+{
+  "name": "tongji-library-chatbot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Static bilingual library assistant for Tongji University international students",
+  "scripts": {
+    "serve": "python3 -m http.server 8000",
+    "test": "node tests/test_retrieval.mjs"
+  }
+}

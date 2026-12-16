@@ -1,0 +1,79 @@
+[
+  {
+    "id": "reference-desks",
+    "category": "Research Support",
+    "question_en": "Where is the reference desk and what is the phone number?",
+    "question_zh": "咨询台在哪里？电话是多少？",
+    "answer_en": "Siping Road: circular desk in the ground-floor lobby, 021-65983994. Jiading: centre of the service desk in the ground-floor lobby, 021-69589455. Huxi: service desk in the ground-floor lobby, 08:00–22:00, 021-51030087. Hubei: circular desk in the ground-floor lobby, 08:00–22:00, 021-66283862. German Library: ground-floor information desk, 021-65985179.",
+    "answer_zh": "四平路：一楼大厅圆形咨询台，021-65983994。嘉定：一楼大厅服务台中区，021-69589455。沪西：一楼大厅服务台，08:00–22:00，021-51030087。沪北：一楼大厅圆形咨询台，08:00–22:00，021-66283862。德文图书馆：一楼咨询台，021-65985179。",
+    "keywords": ["information desk", "reference desk", "phone number", "ask a librarian", "consultation", "咨询台", "服务台", "电话", "联系方式"],
+    "source": "§6.1, §7.5",
+    "related": ["subject-librarian", "contacts-specific"]
+  },
+  {
+    "id": "subject-librarian",
+    "category": "Research Support",
+    "question_en": "Can I get help from a subject librarian?",
+    "question_zh": "可以找学科馆员帮忙吗？",
+    "answer_en": "Yes. International students can contact the subject librarian for their school. They help with foreign-language literature searches, database use and reference management, and can advise on citation styles such as APA, MLA and Chicago. Find contacts on the Library website under Research support → Subject services (https://www.lib.tongji.edu.cn/index.php?classid=11992). To book a session, call or email your subject librarian; hours are usually Monday–Friday, 08:00–17:00, so check with the librarian first.",
+    "answer_zh": "可以。留学生可联系所在学院的学科馆员，他们在外文文献检索、数据库使用和文献管理方面提供帮助，也可咨询 APA、MLA、Chicago 等引用格式。联系人见图书馆网站「科研支持」→「学科服务」（https://www.lib.tongji.edu.cn/index.php?classid=11992）。预约可通过电话或邮件联系学科馆员，时间通常为周一至周五 08:00–17:00，请先与馆员确认。",
+    "keywords": ["subject librarian", "appointment", "literature search help", "学科馆员", "预约", "文献检索", "一对一"],
+    "source": "§6.1 Subject librarians",
+    "related": ["literature-search-help", "reference-management", "reference-desks"]
+  },
+  {
+    "id": "reference-management",
+    "category": "Research Support",
+    "question_en": "Does the Library provide EndNote or reference management software?",
+    "question_zh": "图书馆提供 EndNote 等文献管理软件吗？",
+    "answer_en": "The Library subscribes to EndNote and NoteExpress. Go to the reference management software page, open the download section, and sign in with unified identity authentication before you download. Follow the installer prompts — you do not need a licence key.",
+    "answer_zh": "图书馆订购了 EndNote 和 NoteExpress。进入文献管理软件页面，在下载区使用统一身份认证登录后下载，按安装程序提示操作即可，无需许可证密钥。",
+    "keywords": ["endnote", "noteexpress", "reference manager", "citation style", "apa", "mla", "文献管理", "参考文献", "引用格式"],
+    "source": "§6.3 Reference management and citation",
+    "related": ["subject-librarian", "unified-auth-trouble"]
+  },
+  {
+    "id": "citation-certificate",
+    "category": "Research Support",
+    "question_en": "How do I get an indexing or citation certificate?",
+    "question_zh": "怎么开具收录证明或引用证明？",
+    "answer_en": "Issue your own certificate at https://cscy.tongji.edu.cn/. From off campus you need the VPN, and the system does not support mobile devices, so use a computer. During the trial, Tongji staff and students can issue certificates for their own papers free of charge. An indexing certificate costs CNY 10 per paper per database, and a citation certificate costs CNY 1 per citation, capped at CNY 200 per paper. Hours are Monday–Friday, 08:00–17:00, and service pauses on Tuesday afternoons from 13:30 to 15:00.",
+    "answer_zh": "可在 https://cscy.tongji.edu.cn/ 自助开具。校外访问需使用 VPN，系统不支持手机等移动设备，请用电脑操作。试用期间，同济师生为本人论文开证免费。收录证明按每篇论文每库 10 元收费；引用证明按每条引用 1 元收费，单篇论文上限 200 元。服务时间为周一至周五 08:00–17:00，周二下午 13:30–15:00 暂停服务。",
+    "keywords": ["citation certificate", "indexing certificate", "proof of publication", "收录证明", "引用证明", "开证明", "检索证明"],
+    "source": "§6.4 Indexing and citation certificates",
+    "related": ["vpn", "subject-librarian"]
+  },
+  {
+    "id": "training",
+    "category": "Research Support",
+    "question_en": "Are there library training sessions or lectures I can join?",
+    "question_zh": "图书馆有培训或讲座吗？",
+    "answer_en": "The Library runs Jitu lectures on its resources and services. Topics include database searching, literature reviews, reference management, AI literacy and academic ethics. Lecture news is posted on the Library website and WeChat account, and you can register under Lecture reservations on the homepage. Event notices also appear in the Library news (https://www.lib.tongji.edu.cn/index.php?classid=11979), on the WeChat accounts Tongji University Library and Tongji University Library Services, on the AI assistant Ji Xiaotu, and in emails from the University International Students Office.",
+    "answer_zh": "图书馆定期举办「济图讲堂」，主题包括数据库检索、文献综述、文献管理、AI 素养和学术伦理等。讲座信息发布在图书馆网站和微信公众号，可在主页「讲座预约」报名。活动通知还可查看图书馆新闻（https://www.lib.tongji.edu.cn/index.php?classid=11979）、微信公众号「同济大学图书馆」「同济大学图书馆服务」、「济小图」AI 助手，以及留学生办公室发送的邮件。",
+    "keywords": ["training", "lecture", "workshop", "seminar", "jitu lecture", "培训", "讲座", "济图讲堂", "报名"],
+    "source": "§6.5 Training and events",
+    "related": ["orientation", "help-ji-xiaotu", "hours-special"]
+  },
+  {
+    "id": "language-resources",
+    "category": "Research Support",
+    "question_en": "What language learning resources are available?",
+    "question_zh": "有哪些语言学习资源？",
+    "answer_en": "The Library holds original foreign-language books in English, German, Japanese, French and other languages, plus multilingual reference works and dictionaries. IELTS, TOEFL, CET-4 and CET-6 preparation books are available — search for keywords in the catalogue. The German Library also holds intercultural events, German-themed salons and reading activities.",
+    "answer_zh": "馆藏有英语、德语、日语、法语等外文原版图书，以及多语种工具书和词典。雅思、托福、四六级备考书可在目录中按关键词检索。德文图书馆还举办跨文化活动、德语主题沙龙和阅读活动。",
+    "keywords": ["language learning", "ielts", "toefl", "cet", "dictionary", "chinese learning", "语言学习", "雅思", "托福", "四六级", "词典"],
+    "source": "§6.6 Language resources",
+    "related": ["lib-german-info", "find-books", "training"]
+  },
+  {
+    "id": "literature-search-help",
+    "category": "Research Support",
+    "question_en": "I cannot find literature for my paper. Who can help me?",
+    "question_zh": "写论文找不到文献，谁能帮我？",
+    "answer_en": "Your school's subject librarian can help you search foreign-language literature and use databases. To find foreign dissertations, enter dissertation in the database search or visit the PQDT platform at https://www.pqdtcn.com. To find books, enter keywords in the catalogue — for example IELTS, TOEFL, CET-4 or CET-6 test-preparation books.",
+    "answer_zh": "所在学院的学科馆员可以协助检索外文文献和使用数据库。查找国外学位论文，可在数据库检索框输入 dissertation，或访问 PQDT 平台 https://www.pqdtcn.com。查找图书可在目录中输入关键词，例如雅思、托福、四六级备考书。",
+    "keywords": ["literature search", "cannot find papers", "research help", "检索帮助", "找不到文献", "论文", "查资料"],
+    "source": "§6.2 Literature search help",
+    "related": ["subject-librarian", "theses", "find-books"]
+  }
+]

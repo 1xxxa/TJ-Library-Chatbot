@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Tongji University Library · Library Assistant</title>
+  <meta name="description" content="Bilingual library assistant for international students at Tongji University. Answers come from the official library guide.">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <svg class="logo" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H12v16H6.5A2.5 2.5 0 0 0 4 21.5V5.5Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+        <path d="M20 5.5A2.5 2.5 0 0 0 17.5 3H12v16h5.5A2.5 2.5 0 0 1 20 21.5V5.5Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+      </svg>
+      <div class="brand-text">
+        <h1 id="appTitle">Tongji University Library</h1>
+        <p id="appSubtitle">Library Assistant for International Students</p>
+      </div>
+    </div>
+    <div class="topbar-actions">
+      <button id="langToggle" class="ghost" type="button">中文</button>
+      <button id="aboutBtn" class="ghost icon" type="button" aria-label="About this assistant">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/>
+          <path d="M12 10.5v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          <circle cx="12" cy="7.6" r="1.1" fill="currentColor"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="chat" id="chat" aria-live="polite" aria-busy="true"></main>
+
+  <form class="composer" id="composer" autocomplete="off">
+    <label class="sr-only" for="input" id="inputLabel">Ask a question</label>
+    <input id="input" type="text" enterkeyhint="send" placeholder="Ask a question…" disabled>
+    <button type="submit" id="sendBtn" class="send" aria-label="Send" disabled>
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M4 12h14M12.5 5.5 19 12l-6.5 6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </button>
+  </form>
+
+  <p class="footnote" id="footnote"></p>
+
+  <dialog id="about" class="about">
+    <div class="about-head">
+      <h2 id="aboutTitle">About this assistant</h2>
+      <button type="button" class="ghost icon" id="aboutClose" aria-label="Close">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+    <div id="aboutBody"></div>
+  </dialog>
+
+  <script type="module" src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,134 @@
+[
+  {
+    "id": "db-foreign",
+    "category": "Digital Resources",
+    "question_en": "Which foreign-language databases can I use?",
+    "question_zh": "有哪些外文数据库可以用？",
+    "answer_en": "The Library subscribes to foreign-language databases including Web of Science, Scopus, ScienceDirect (Elsevier), SpringerLink (Springer Nature Link), IEEE, JSTOR, and ProQuest Dissertations and Theses (PQDT).",
+    "answer_zh": "图书馆订购的外文数据库包括 Web of Science、Scopus、ScienceDirect（爱思唯尔）、SpringerLink（施普林格·自然）、IEEE、JSTOR 以及 ProQuest 学位论文库（PQDT）。",
+    "keywords": ["database", "web of science", "scopus", "sciencedirect", "ieee", "jstor", "pqdt", "springer", "数据库", "外文", "文献库"],
+    "source": "§5.1 Databases",
+    "related": ["db-chinese", "vpn", "help-ji-xiaotu"]
+  },
+  {
+    "id": "db-chinese",
+    "category": "Digital Resources",
+    "question_en": "Which Chinese databases are available?",
+    "question_zh": "有哪些中文数据库？",
+    "answer_en": "Chinese databases include CNKI, Wanfang, VIP and Chaoxing Digital Library.",
+    "answer_zh": "中文数据库包括中国知网（CNKI）、万方、维普和超星数字图书馆。",
+    "keywords": ["cnki", "wanfang", "vip", "chaoxing", "chinese database", "知网", "万方", "维普", "超星", "中文数据库"],
+    "source": "§5.1",
+    "related": ["db-foreign", "vpn"]
+  },
+  {
+    "id": "ebooks-journals",
+    "category": "Digital Resources",
+    "question_en": "How many e-books and e-journals does the Library have?",
+    "question_zh": "图书馆有多少电子书和电子期刊？",
+    "answer_en": "The collection includes about 21.71 million e-books and dissertations, about 860,000 Chinese e-journals and about 1.24 million foreign-language e-journals. See the Databases list for the full range of e-books and e-journals.",
+    "answer_zh": "馆藏电子书与学位论文约 2,171 万种，中文电子期刊约 86 万种，外文电子期刊约 124 万种。完整的电子书刊清单请见数据库列表。",
+    "keywords": ["e-book", "ebook", "e-journal", "how many", "collection size", "电子书", "电子期刊", "馆藏量"],
+    "source": "§5.2 E-books, journals, and theses",
+    "related": ["db-foreign", "theses"]
+  },
+  {
+    "id": "theses",
+    "category": "Digital Resources",
+    "question_en": "How do I find theses and dissertations?",
+    "question_zh": "怎么查学位论文？",
+    "answer_en": "Search Tongji theses in the catalogue or the Library's thesis database. For foreign dissertations, use PQDT: enter dissertation in the database search, or visit https://www.pqdtcn.com and register a personal account to send purchase requests to the Library.",
+    "answer_zh": "同济学位论文可在目录或图书馆学位论文库中检索。查找国外学位论文可使用 PQDT：在数据库检索框中输入 dissertation，或访问 https://www.pqdtcn.com 注册个人账号后向图书馆提交采购申请。",
+    "keywords": ["thesis", "dissertation", "pqdt", "find thesis", "学位论文", "毕业论文", "查论文", "PQDT"],
+    "source": "§5.2",
+    "related": ["ebooks-journals", "own-thesis", "literature-search-help"]
+  },
+  {
+    "id": "own-thesis",
+    "category": "Digital Resources",
+    "question_en": "How do I submit my own thesis to the library?",
+    "question_zh": "我自己的学位论文怎么提交给图书馆？",
+    "answer_en": "Your school or the Graduate School archives it. The Library does not accept submissions from students, so ask your school's academic affairs office about the process.",
+    "answer_zh": "本人学位论文由学院或研究生院归档，图书馆不接收学生个人提交。具体流程请咨询所在学院教务办公室。",
+    "keywords": ["submit thesis", "thesis submission", "archive my thesis", "论文提交", "学位论文提交", "归档"],
+    "source": "§5.2",
+    "related": ["theses", "graduation-clearance"]
+  },
+  {
+    "id": "vpn",
+    "category": "Off-campus Access",
+    "question_en": "How do I access databases from off campus?",
+    "question_zh": "在校外怎么访问数据库？",
+    "answer_en": "Option 1 is the University VPN: download the VPN client and read the instructions at https://nic.tongji.edu.cn/9718/list.htm. Call 021-65989006 for help. International students can sign in with unified identity authentication. Option 2 is CARSI institutional sign-in, which not all databases support.",
+    "answer_zh": "方式一：使用学校 VPN。下载 VPN 客户端并按说明配置，说明见 https://nic.tongji.edu.cn/9718/list.htm，求助电话 021-65989006。留学生可通过统一身份认证登录。方式二：使用 CARSI 机构登录，但并非所有数据库都支持。",
+    "keywords": ["vpn", "off campus", "remote access", "outside campus", "from home", "at home", "校外", "远程访问", "在家", "校园网", "校外访问"],
+    "source": "§5.3 Off-campus access",
+    "related": ["carsi", "unified-auth-trouble", "remote-study"]
+  },
+  {
+    "id": "carsi",
+    "category": "Off-campus Access",
+    "question_en": "How do I sign in through CARSI?",
+    "question_zh": "CARSI 机构登录怎么操作？",
+    "answer_en": "Not all databases support CARSI. For ScienceDirect: open the platform, select Sign in, choose Sign in with another account, select Sign in through your institution, enter Tongji University, then enter your campus card account and password. Check the database's introduction page to see whether it supports CARSI. CARSI does not need a VPN, so it works well after you return home.",
+    "answer_zh": "并非所有数据库都支持 CARSI。以 ScienceDirect 为例：打开平台，点击 Sign in，选择 Sign in with another account，再选 Sign in through your institution，输入 Tongji University，然后输入校园卡账号和密码。是否支持 CARSI 请查看数据库介绍页。CARSI 不需要 VPN，回国后也能照常使用。",
+    "keywords": ["carsi", "sign in with institution", "federated login", "sciencedirect", "CARSI", "机构登录", "校外访问", "回国"],
+    "source": "§5.3 Option 2",
+    "related": ["vpn", "unified-auth-trouble"]
+  },
+  {
+    "id": "unified-auth-trouble",
+    "category": "Off-campus Access",
+    "question_en": "I cannot sign in with unified identity authentication. What should I do?",
+    "question_zh": "统一身份认证登录失败怎么办？",
+    "answer_en": "Use your campus card account (your student or staff number) and your password. If you cannot sign in, clear the cache and cookies, then switch your browser to high-speed mode if available. If that does not work, call the System Management Department on 021-65982732.",
+    "answer_zh": "使用校园卡账号（学号或工号）和密码登录。若无法登录，请清除浏览器缓存和 Cookie，如浏览器有高速模式请切换后再试。仍无法解决请致电信息化办公室系统管理部门 021-65982732。",
+    "keywords": ["cannot login", "password", "sign in failed", "cache", "cookies", "登录失败", "密码", "账号", "缓存", "65982732"],
+    "source": "§5.3, §5.6",
+    "related": ["vpn", "carsi", "contacts-specific"]
+  },
+  {
+    "id": "db-access-rules",
+    "category": "Digital Resources",
+    "question_en": "Why can't I open a database link from Google?",
+    "question_zh": "为什么从搜索引擎点开的数据库链接打不开？",
+    "answer_en": "Open databases from the links on the Library website; links from third-party search engines may not work. Some databases limit downloads, and too many downloads can block your access — read the announcements at https://www.lib.tongji.edu.cn/index.php?classid=12429. If a database fails or you have a search problem, contact the person listed on the database page.",
+    "answer_zh": "请从图书馆网站上的链接进入数据库，第三方搜索引擎提供的链接可能无法使用。部分数据库限制下载量，下载过多会导致访问被封，相关通知见 https://www.lib.tongji.edu.cn/index.php?classid=12429。数据库故障或检索问题，请联系数据库页面列出的负责人。",
+    "keywords": ["link not working", "access blocked", "download limit", "database error", "打不开", "链接失效", "下载限制", "被封"],
+    "source": "§5.4 Access rules",
+    "related": ["copyright", "db-foreign", "help-ji-xiaotu"]
+  },
+  {
+    "id": "copyright",
+    "category": "Digital Resources",
+    "question_en": "Can I download and use articles freely?",
+    "question_zh": "下载的文献可以随便用吗？",
+    "answer_en": "Use documents for personal research, study and classroom teaching only — not for commercial purposes. Do not download in bulk or use automated tools: for example, do not use Thunder (Xunlei) to download files continuously, and do not use CERNET Express, Tencent Browser, Thunder or similar tools to download full texts. Do not share, resell or commercially use downloaded documents. Documents from interlibrary loan and document delivery are protected by the Copyright Law of the People's Republic of China, and you are responsible for any infringement caused by misuse.",
+    "answer_zh": "文献仅可用于个人研究、学习和课堂教学，不得用于商业目的。不得批量下载或使用自动化工具，例如不得用迅雷连续下载文件，也不得使用教育网直通车、腾讯浏览器、迅雷等工具下载全文。不得分享、转售或将下载文献用于商业用途。馆际互借与文献传递所得文献受《中华人民共和国著作权法》保护，因不当使用造成的侵权由你本人负责。",
+    "keywords": ["copyright", "legal", "commercial use", "share article", "版权", "著作权", "商用", "转发", "合规"],
+    "source": "§5.5 Downloading and copyright",
+    "related": ["bulk-download-consequences", "db-access-rules"]
+  },
+  {
+    "id": "bulk-download-consequences",
+    "category": "Digital Resources",
+    "question_en": "What happens if I bulk-download articles?",
+    "question_zh": "批量下载文献会有什么处罚？",
+    "answer_en": "If you break the download rules, the Library notifies your school or department and posts a notice on the Library homepage, asks you to write a self-criticism (a written statement admitting the violation), and suspends your borrowing rights for six months.",
+    "answer_zh": "违反下载规定的，图书馆将通知你所在学院或部门并在图书馆主页通报，要求你提交书面检讨（承认违规事实的书面说明），并暂停你的借阅权限 6 个月。",
+    "keywords": ["punishment", "penalty", "bulk download", "suspend", "self-criticism", "处罚", "通报", "检讨", "停借", "6个月"],
+    "source": "§5.5",
+    "related": ["copyright", "overdue"]
+  },
+  {
+    "id": "help-ji-xiaotu",
+    "category": "Digital Resources",
+    "question_en": "Is there an online AI assistant I can ask?",
+    "question_zh": "图书馆有在线 AI 助手吗？",
+    "answer_en": "Yes. Ji Xiaotu is the artificial intelligence assistant on the Library website.",
+    "answer_zh": "有。图书馆网站上的「济小图」是智能问答助手。",
+    "keywords": ["ai assistant", "ji xiaotu", "chatbot", "online help", "AI助手", "济小图", "智能问答", "在线咨询"],
+    "source": "§5.6, §6.5, §7.5",
+    "related": ["db-access-rules", "contacts-specific"]
+  }
+]

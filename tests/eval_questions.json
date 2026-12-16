@@ -1,0 +1,465 @@
+[
+  {
+    "q": "How many books can I borrow?",
+    "lang": "en",
+    "expect": [
+      "borrow-quota"
+    ]
+  },
+  {
+    "q": "How do I renew my books?",
+    "lang": "en",
+    "expect": [
+      "renew"
+    ]
+  },
+  {
+    "q": "What time does the library open?",
+    "lang": "en",
+    "expect": [
+      "hours-regular"
+    ]
+  },
+  {
+    "q": "How do I check in after reserving a seat?",
+    "lang": "en",
+    "expect": [
+      "seat-reserve-rules"
+    ]
+  },
+  {
+    "q": "Where can I print my documents?",
+    "lang": "en",
+    "expect": [
+      "printing-where"
+    ]
+  },
+  {
+    "q": "How do I access databases from home?",
+    "lang": "en",
+    "expect": [
+      "vpn"
+    ]
+  },
+  {
+    "q": "I lost a book, what should I do?",
+    "lang": "en",
+    "expect": [
+      "lost-book"
+    ]
+  },
+  {
+    "q": "How do I get library access as an exchange student?",
+    "lang": "en",
+    "expect": [
+      "entry-nondegree"
+    ]
+  },
+  {
+    "q": "Can I bring a friend from another university into the library?",
+    "lang": "en",
+    "expect": [
+      "entry-other-university",
+      "entry-friends"
+    ]
+  },
+  {
+    "q": "What is the phone number of the Jiading campus information desk?",
+    "lang": "en",
+    "expect": [
+      "reference-desks",
+      "contacts-desks"
+    ]
+  },
+  {
+    "q": "How do I clear my account before graduation?",
+    "lang": "en",
+    "expect": [
+      "graduation-clearance"
+    ]
+  },
+  {
+    "q": "How many books can I return at the self-service kiosk?",
+    "lang": "en",
+    "expect": [
+      "kiosk-return"
+    ]
+  },
+  {
+    "q": "Is the German Library open 24 hours?",
+    "lang": "en",
+    "expect": [
+      "hours-german",
+      "lib-german"
+    ]
+  },
+  {
+    "q": "How much is printing per page?",
+    "lang": "en",
+    "expect": [
+      "printing-cost"
+    ]
+  },
+  {
+    "q": "Can I use Web of Science off campus?",
+    "lang": "en",
+    "expect": [
+      "vpn",
+      "db-foreign",
+      "carsi"
+    ]
+  },
+  {
+    "q": "续借能续几次？",
+    "lang": "zh",
+    "expect": [
+      "renew"
+    ]
+  },
+  {
+    "q": "图书馆几点关门？",
+    "lang": "zh",
+    "expect": [
+      "hours-regular"
+    ]
+  },
+  {
+    "q": "图书超期了会怎么样？",
+    "lang": "zh",
+    "expect": [
+      "overdue"
+    ]
+  },
+  {
+    "q": "德文图书馆是24小时开放吗？",
+    "lang": "zh",
+    "expect": [
+      "hours-german",
+      "lib-german"
+    ]
+  },
+  {
+    "q": "怎么连WiFi？",
+    "lang": "zh",
+    "expect": [
+      "wifi"
+    ]
+  },
+  {
+    "q": "六人以上的小组怎么预约研讨间？",
+    "lang": "zh",
+    "expect": [
+      "room-group-application"
+    ]
+  },
+  {
+    "q": "学位论文在哪个数据库查？",
+    "lang": "zh",
+    "expect": [
+      "theses"
+    ]
+  },
+  {
+    "q": "毕业离校前要办什么手续？",
+    "lang": "zh",
+    "expect": [
+      "graduation-clearance"
+    ]
+  },
+  {
+    "q": "where is the library",
+    "lang": "en",
+    "expect": [
+      "lib-location"
+    ]
+  },
+  {
+    "q": "Where can I find the library?",
+    "lang": "en",
+    "expect": [
+      "lib-location"
+    ]
+  },
+  {
+    "q": "图书馆在哪里",
+    "lang": "zh",
+    "expect": [
+      "lib-location"
+    ]
+  },
+  {
+    "q": "图书馆怎么走",
+    "lang": "zh",
+    "expect": [
+      "lib-location"
+    ]
+  },
+  {
+    "q": "how do I get to the Jiading campus library",
+    "lang": "en",
+    "expect": [
+      "lib-jiading"
+    ]
+  },
+  {
+    "q": "address of the German Library",
+    "lang": "en",
+    "expect": [
+      "lib-german"
+    ]
+  },
+  {
+    "q": "沪西医学图书馆地址",
+    "lang": "zh",
+    "expect": [
+      "lib-huxi"
+    ]
+  },
+  {
+    "q": "图书馆座位在哪里预约",
+    "lang": "zh",
+    "expect": [
+      "space-reserve-where",
+      "seat-reserve-rules"
+    ],
+    "not": [
+      "lib-location"
+    ]
+  },
+  {
+    "q": "how do I borrow a book",
+    "lang": "en",
+    "expect": [
+      "borrow-how"
+    ]
+  },
+  {
+    "q": "怎么借书",
+    "lang": "zh",
+    "expect": [
+      "borrow-how"
+    ]
+  },
+  {
+    "q": "我想预约学习空间",
+    "lang": "zh",
+    "expect": [
+      "hub-space"
+    ]
+  },
+  {
+    "q": "I want to print something",
+    "lang": "en",
+    "expect": [
+      "hub-print"
+    ]
+  },
+  {
+    "q": "怎么进图书馆",
+    "lang": "zh",
+    "expect": [
+      "hub-access"
+    ]
+  },
+  {
+    "q": "数据库怎么用",
+    "lang": "zh",
+    "expect": [
+      "hub-digital"
+    ]
+  },
+  {
+    "q": "我登录不上",
+    "lang": "zh",
+    "expect": [
+      "hub-login"
+    ]
+  },
+  {
+    "q": "我需要交多少钱",
+    "lang": "zh",
+    "expect": [
+      "hub-fees"
+    ]
+  },
+  {
+    "q": "能帮我找文献吗",
+    "lang": "zh",
+    "expect": [
+      "hub-research"
+    ]
+  },
+  {
+    "q": "阅览座位怎么预约、怎么签到？",
+    "lang": "zh",
+    "expect": [
+      "seat-reserve-rules"
+    ],
+    "not": [
+      "hub-space"
+    ]
+  },
+  {
+    "q": "Where is the Siping Road Campus Library?",
+    "lang": "en",
+    "expect": [
+      "lib-siping"
+    ],
+    "not": [
+      "lib-siping-info"
+    ]
+  },
+  {
+    "q": "where is the siping road campus library",
+    "lang": "en",
+    "expect": [
+      "lib-siping"
+    ],
+    "not": [
+      "lib-siping-info"
+    ]
+  },
+  {
+    "q": "What is inside the Siping Road Campus Library?",
+    "lang": "en",
+    "expect": [
+      "lib-siping-info"
+    ]
+  },
+  {
+    "q": "四平路校区图书馆有什么馆藏和设施？",
+    "lang": "zh",
+    "expect": [
+      "lib-siping-info"
+    ]
+  },
+  {
+    "q": "Where is the German Library?",
+    "lang": "en",
+    "expect": [
+      "lib-german"
+    ],
+    "not": [
+      "lib-german-info"
+    ]
+  },
+  {
+    "q": "Can I borrow a laptop or projector?",
+    "lang": "en",
+    "expect": [
+      "equipment-borrow"
+    ]
+  },
+  {
+    "q": "Is there support for students with disabilities?",
+    "lang": "en",
+    "expect": [
+      "accessibility-support"
+    ]
+  },
+  {
+    "q": "Where can I get drinking water?",
+    "lang": "en",
+    "expect": [
+      "water-restrooms"
+    ],
+    "not": [
+      "lockers"
+    ]
+  },
+  {
+    "q": "How do I submit my own thesis?",
+    "lang": "en",
+    "expect": [
+      "own-thesis"
+    ],
+    "not": [
+      "theses"
+    ]
+  },
+  {
+    "q": "怎么提交学位论文？",
+    "lang": "zh",
+    "expect": [
+      "own-thesis"
+    ]
+  },
+  {
+    "q": "How do I find theses and dissertations?",
+    "lang": "en",
+    "expect": [
+      "theses"
+    ]
+  },
+  {
+    "q": "What is the capital of France?",
+    "lang": "en",
+    "expect": null
+  },
+  {
+    "q": "How do I apply for a national scholarship?",
+    "lang": "en",
+    "expect": null
+  },
+  {
+    "q": "附近有什么好吃的餐厅？",
+    "lang": "zh",
+    "expect": null
+  },
+  {
+    "q": "how can I borrow a book",
+    "lang": "en",
+    "expect": [
+      "borrow-how"
+    ]
+  },
+  {
+    "q": "我想借书，需要什么步骤？",
+    "lang": "zh",
+    "expect": [
+      "borrow-how"
+    ]
+  },
+  {
+    "q": "我是学历生，怎么借书？",
+    "lang": "zh",
+    "expect": [
+      "borrow-student"
+    ]
+  },
+  {
+    "q": "how do I get into the library",
+    "lang": "en",
+    "expect": [
+      "hub-access"
+    ]
+  },
+  {
+    "q": "我没有校园卡怎么进图书馆",
+    "lang": "zh",
+    "expect": [
+      "hub-access"
+    ]
+  },
+  {
+    "q": "I am an alumnus. How do I borrow a book?",
+    "lang": "en",
+    "expect": [
+      "borrow-alumni"
+    ]
+  },
+  {
+    "q": "I am a reader from another university. How do I borrow a book?",
+    "lang": "en",
+    "expect": [
+      "borrow-other"
+    ]
+  },
+  {
+    "q": "我是外校读者，怎么借书？",
+    "lang": "zh",
+    "expect": [
+      "borrow-other"
+    ]
+  }
+]

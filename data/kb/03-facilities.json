@@ -1,0 +1,123 @@
+[
+  {
+    "id": "printing-where",
+    "category": "Facilities",
+    "question_en": "Where can I print or copy documents?",
+    "question_zh": "在哪里可以打印复印？",
+    "answer_en": "Self-service printing, copying and scanning are available in the ground-floor lobby near the information desk at all campuses. Black-and-white and colour printing are both available, and colour costs more. Scan the QR code on the machine and follow the prompts in Yunjiayin or Bee Self-service Printing; when you swipe your card to confirm, the screen shows the page count and the charge.",
+    "answer_zh": "各校区图书馆一楼大厅咨询台附近均设有自助打印、复印和扫描设备，支持黑白与彩色，彩色收费更高。扫描机器上的二维码，按「云打印」或「小蜜蜂自助打印」提示操作；刷卡确认时屏幕会显示页数和费用。",
+    "keywords": ["print", "copy", "scan", "printer", "yunjiayin", "bee", "打印", "复印", "扫描", "云打印", "小蜜蜂"],
+    "source": "§3.1 Printing, copying, and scanning",
+    "related": ["printing-cost", "wifi"]
+  },
+  {
+    "id": "printing-cost",
+    "category": "Facilities",
+    "question_en": "How much does printing and copying cost?",
+    "question_zh": "打印复印怎么收费？",
+    "answer_en": "Copying in black and white costs CNY 0.10 per A4 sheet and CNY 0.20 per A3 sheet. Printing in black and white costs CNY 0.20 per A4 sheet and CNY 0.40 per A3 sheet. Colour copying or printing costs CNY 1.20 per A4 sheet and CNY 2.40 per A3 sheet.",
+    "answer_zh": "黑白复印：A4 每页 0.10 元，A3 每页 0.20 元。黑白打印：A4 每页 0.20 元，A3 每页 0.40 元。彩色复印或打印：A4 每页 1.20 元，A3 每页 2.40 元。",
+    "keywords": ["price", "cost", "fee", "charge", "how much", "printing price", "价格", "收费", "多少钱", "打印费"],
+    "source": "§3.1 Charges",
+    "related": ["printing-where"]
+  },
+  {
+    "id": "wifi",
+    "category": "Facilities",
+    "question_en": "How do I connect to Wi-Fi in the library?",
+    "question_zh": "图书馆怎么连 Wi-Fi？",
+    "answer_en": "Connect to TJ-WIFI, TJ-GUEST-WIFI or eduroam. These networks are run by the University.",
+    "answer_zh": "可连接 TJ-WIFI、TJ-GUEST-WIFI 或 eduroam，这些网络均由学校提供。",
+    "keywords": ["wifi", "wi-fi", "internet", "network", "eduroam", "网络", "无线", "上网", "无线网"],
+    "source": "§3.2 Wi-Fi",
+    "related": ["vpn", "unified-auth-trouble"]
+  },
+  {
+    "id": "lockers",
+    "category": "Facilities",
+    "question_en": "Can I store my things in a locker?",
+    "question_zh": "馆内有储物柜可以存东西吗？",
+    "answer_en": "Yes. Swipe your campus card to open a locker. Each locker is for one use only: when you open it again, it becomes available to others. On Siping Road Campus go to the ground-floor duty room for help; on other campuses go to the information desk.",
+    "answer_zh": "可以。刷校园卡即可打开储物柜。储物柜仅限一次性使用：再次打开后即释放给他人使用。四平路校区可到一楼值班室求助，其他校区请找服务台。",
+    "keywords": ["locker", "storage", "bag", "deposit", "储物柜", "存包", "寄存"],
+    "source": "§3.3 Lockers and other facilities",
+    "related": ["printing-where", "water-restrooms"]
+  },
+  {
+    "id": "water-restrooms",
+    "category": "Facilities",
+    "question_en": "Where can I get drinking water or find a restroom?",
+    "question_zh": "在哪里可以接开水？卫生间在哪？",
+    "answer_en": "Drinking water is available from a hot-water room or dispenser on each floor, and there are restrooms on every floor.",
+    "answer_zh": "各楼层设有开水间或饮水机，每层均有卫生间。",
+    "keywords": ["drinking water", "hot water", "restroom", "toilet", "开水", "饮水", "卫生间", "厕所"],
+    "source": "§3.3 Lockers and other facilities",
+    "related": ["lockers", "electronic-reading-room"]
+  },
+  {
+    "id": "kiosk-return",
+    "category": "Facilities",
+    "question_en": "How do I use the self-service kiosk?",
+    "question_zh": "自助借还机怎么用？一次能还几本？",
+    "answer_en": "Self-service kiosks are in the ground-floor lobby or at the circulation desk of each campus. You can return up to nine books at a time, using your campus card or a cross-campus QR code.",
+    "answer_zh": "各校区图书馆一楼大厅或借还书处均设有自助借还机。每次最多可归还 9 册图书，可使用校园卡或跨校区二维码。",
+    "keywords": ["kiosk", "self-service", "return books", "nine books", "自助借还", "还书机", "9本", "还书"],
+    "source": "§3.3, §4.3",
+    "related": ["return-channels", "seat-screens"]
+  },
+  {
+    "id": "seat-screens",
+    "category": "Facilities",
+    "question_en": "How do I find my reserved seat?",
+    "question_zh": "预约的座位怎么找？",
+    "answer_en": "Each reading seat has an e-ink screen. Swipe your card or scan a code to take the seat that matches your number. Each floor also has a large seat-selection screen.",
+    "answer_zh": "每个阅览座位都配有电子墨水屏。刷卡或扫码后对号入座即可。每层楼还设有大型选座屏。",
+    "keywords": ["find seat", "seat number", "e-ink", "screen", "座位号", "选座", "墨水屏", "找座位"],
+    "source": "§3.3, §2.4",
+    "related": ["seat-reserve-rules", "seat-temp-absence"]
+  },
+  {
+    "id": "electronic-reading-room",
+    "category": "Facilities",
+    "question_en": "Can I use the electronic reading room and its computers?",
+    "question_zh": "电子阅览室的电脑怎么用？",
+    "answer_en": "The electronic reading room is free for Tongji staff and students. Swipe your campus card to choose a seat and sit at the matching number. You can use a computer for up to two hours; the system tells you when time is up, and you swipe your card again to sign out. If you do not sign out, the extra time counts as a violation and you cannot use the computers for three days. You can sign in again 15 minutes after you swipe out.",
+    "answer_zh": "电子阅览室对同济师生免费开放。刷卡选座后对号入座，单次上机最长 2 小时，到时系统会提示，需再次刷卡下机。未下机则超时部分计为违约，3 天内不能使用电脑；刷卡下机后 15 分钟可重新上机。",
+    "keywords": ["computer", "electronic reading room", "two hours", "sign out", "pc", "电脑", "电子阅览室", "上机", "2小时"],
+    "source": "§3.4 Computers and reading rooms",
+    "related": ["catalogue-computers", "room-violations"]
+  },
+  {
+    "id": "catalogue-computers",
+    "category": "Facilities",
+    "question_en": "What can I use the catalogue computers for?",
+    "question_zh": "检索机可以用来做什么？",
+    "answer_en": "Use catalogue computers only to check the Library website, the collections, book and journal information, and your borrowing record. Do not install your own software, use discs, play games, chat or trade stocks.",
+    "answer_zh": "检索机仅用于访问图书馆网站、查询馆藏、书刊信息和本人借阅记录。不得自行安装软件、使用光盘，也不得玩游戏、聊天或炒股。",
+    "keywords": ["catalogue computer", "opac terminal", "search computer", "检索机", "查询电脑", "不能玩游戏"],
+    "source": "§3.4",
+    "related": ["electronic-reading-room", "find-books"]
+  },
+  {
+    "id": "equipment-borrow",
+    "category": "Facilities",
+    "question_en": "Can I borrow a laptop, projector or headphones?",
+    "question_zh": "可以借笔记本电脑、投影仪或耳机吗？",
+    "answer_en": "Ask the Library about borrowing laptops, projectors, headphones or similar equipment.",
+    "answer_zh": "如需借用笔记本电脑、投影仪、耳机等设备，可向图书馆咨询。",
+    "keywords": ["laptop", "projector", "headphones", "borrow equipment", "笔记本", "投影仪", "耳机", "设备借用"],
+    "source": "§3.5 Equipment and accessibility",
+    "related": ["electronic-reading-room", "lib-jiading-info"]
+  },
+  {
+    "id": "accessibility-support",
+    "category": "Facilities",
+    "question_en": "Is there support for students with disabilities?",
+    "question_zh": "有身心障碍的学生能获得什么帮助？",
+    "answer_en": "International students with disabilities can ask the information desk for help with using the Library.",
+    "answer_zh": "有身心障碍的留学生可向服务台寻求使用图书馆方面的帮助。",
+    "keywords": ["disability", "accessibility", "wheelchair", "special needs", "无障碍", "残障", "残疾", "特殊需求"],
+    "source": "§3.5 Equipment and accessibility",
+    "related": ["reference-desks", "contacts-desks"]
+  }
+]

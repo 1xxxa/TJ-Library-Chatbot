@@ -1,0 +1,134 @@
+[
+  {
+    "id": "hub-space",
+    "routing": true,
+    "category": "Study Spaces",
+    "question_en": "I want to book a study space.",
+    "question_zh": "我想预约学习空间。",
+    "answer_en": "There are reading seats, long-term seats and group study rooms, each with different rules. Which one do you need?",
+    "answer_zh": "图书馆有阅览座位、长期学习座位和小组研讨间，规则各不相同。你想预约哪一种？",
+    "keywords": ["book a seat", "reserve a room", "study space", "预约", "预约座位", "预约研讨间"],
+    "options": ["space-reserve-where", "seat-reserve-rules", "room-reserve", "seat-longterm"],
+    "option_labels": {
+      "space-reserve-where": { "en": "Where to reserve", "zh": "预约入口" },
+      "seat-reserve-rules": { "en": "Reading seat", "zh": "阅览座位" },
+      "room-reserve": { "en": "Group study room", "zh": "小组研讨间" },
+      "seat-longterm": { "en": "Long-term seat", "zh": "长期座位" }
+    },
+    "source": "§2.2–2.3",
+    "related": ["space-types", "room-rules"]
+  },
+  {
+    "id": "hub-print",
+    "routing": true,
+    "category": "Facilities",
+    "question_en": "I want to print, copy or scan something.",
+    "question_zh": "我想打印、复印或扫描。",
+    "answer_en": "Self-service printing, copying and scanning are available in the ground-floor lobby of every campus library. What do you need to know?",
+    "answer_zh": "各校区图书馆一楼大厅都有自助打印、复印和扫描设备。你想了解哪方面？",
+    "keywords": ["print", "printing", "photocopy", "scan", "打印", "复印", "扫描"],
+    "options": ["printing-where", "printing-cost"],
+    "option_labels": {
+      "printing-where": { "en": "Where to print", "zh": "在哪里打印" },
+      "printing-cost": { "en": "Printing prices", "zh": "收费标准" }
+    },
+    "source": "§3.1",
+    "related": ["wifi", "electronic-reading-room"]
+  },
+  {
+    "id": "hub-digital",
+    "routing": true,
+    "category": "Digital Resources",
+    "question_en": "How do I use the library databases?",
+    "question_zh": "怎么使用图书馆数据库？",
+    "answer_en": "It depends on whether you need Chinese or foreign-language databases, and whether you are on or off campus. Which one do you need?",
+    "answer_zh": "取决于你需要中文还是外文数据库，以及在校内还是校外。你想了解哪一项？",
+    "keywords": ["database", "databases", "e-resources", "数据库", "电子资源"],
+    "options": ["db-foreign", "db-chinese", "vpn", "carsi"],
+    "option_labels": {
+      "db-foreign": { "en": "Foreign-language databases", "zh": "外文数据库" },
+      "db-chinese": { "en": "Chinese databases", "zh": "中文数据库" },
+      "vpn": { "en": "Off-campus access", "zh": "校外访问" },
+      "carsi": { "en": "CARSI sign-in", "zh": "CARSI 登录" }
+    },
+    "source": "§5.1–5.3",
+    "related": ["theses", "help-ji-xiaotu"]
+  },
+  {
+    "id": "hub-access",
+    "routing": true,
+    "category": "Entry & Access",
+    "question_en": "How do I get into the library?",
+    "question_zh": "怎么进图书馆？",
+    "answer_en": "Entry rules depend on who you are. Which describes you best?",
+    "answer_zh": "入馆规则因身份而异。下面哪种情况最符合你？",
+    "keywords": ["enter the library", "get access", "entry", "入馆", "进馆", "权限"],
+    "options": ["entry-card", "entry-nondegree", "entry-alumni", "entry-other-university"],
+    "option_labels": {
+      "entry-card": { "en": "Tongji staff or student", "zh": "在校师生" },
+      "entry-nondegree": { "en": "Non-degree student", "zh": "非学历留学生" },
+      "entry-alumni": { "en": "Alumni", "zh": "校友" },
+      "entry-other-university": { "en": "Other university reader", "zh": "外校读者" }
+    },
+    "source": "§1.4",
+    "related": ["entry-friends", "conduct-rules"]
+  },
+  {
+    "id": "hub-fees",
+    "routing": true,
+    "category": "Fines & Lost Items",
+    "question_en": "How much do I have to pay?",
+    "question_zh": "我需要交多少钱？",
+    "answer_en": "Charges depend on the situation. Which one applies to you?",
+    "answer_zh": "费用取决于具体情况。下面哪种情况符合你？",
+    "keywords": ["fee", "fines", "pay", "charge", "罚款", "收费", "赔偿", "多少钱"],
+    "options": ["overdue", "lost-book", "damaged-book", "printing-cost", "ill-charges"],
+    "option_labels": {
+      "overdue": { "en": "Overdue books", "zh": "图书超期" },
+      "lost-book": { "en": "Lost book", "zh": "丢书" },
+      "damaged-book": { "en": "Damaged book", "zh": "图书污损" },
+      "printing-cost": { "en": "Printing", "zh": "打印收费" },
+      "ill-charges": { "en": "Document delivery", "zh": "文献传递" }
+    },
+    "source": "§4.5",
+    "related": ["unresolved-issues"]
+  },
+  {
+    "id": "hub-research",
+    "routing": true,
+    "category": "Research Support",
+    "question_en": "Can the library help me find literature?",
+    "question_zh": "图书馆能帮我找文献吗？",
+    "answer_en": "The library offers several kinds of research support. Which do you need?",
+    "answer_zh": "图书馆提供多种科研支持服务。你需要哪一项？",
+    "keywords": ["literature", "research help", "find papers", "文献", "论文", "科研支持"],
+    "options": ["literature-search-help", "theses", "subject-librarian", "reference-management"],
+    "option_labels": {
+      "literature-search-help": { "en": "Literature search", "zh": "文献检索" },
+      "theses": { "en": "Theses and dissertations", "zh": "学位论文" },
+      "subject-librarian": { "en": "Subject librarian", "zh": "学科馆员" },
+      "reference-management": { "en": "Reference management", "zh": "文献管理" }
+    },
+    "source": "§6.2",
+    "related": ["training", "citation-certificate"]
+  },
+  {
+    "id": "hub-login",
+    "routing": true,
+    "category": "Off-campus Access",
+    "question_en": "I cannot log in.",
+    "question_zh": "我登录不上。",
+    "answer_en": "Login problems usually fall into one of these. Which one is yours?",
+    "answer_zh": "登录问题通常属于以下几种情况。你遇到的是哪一种？",
+    "keywords": ["cannot login", "login failed", "登录失败", "登录不上", "密码"],
+    "options": ["unified-auth-trouble", "vpn", "carsi", "contacts-specific"],
+    "option_labels": {
+      "unified-auth-trouble": { "en": "Unified identity sign-in", "zh": "统一身份认证" },
+      "vpn": { "en": "Off-campus VPN", "zh": "校外 VPN" },
+      "carsi": { "en": "CARSI sign-in", "zh": "CARSI 登录" },
+      "contacts-specific": { "en": "Contact support", "zh": "联系技术支持" }
+    },
+    "source": "§5.3, §5.6",
+    "related": ["wifi"]
+  }
+]

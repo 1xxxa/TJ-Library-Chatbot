@@ -1,0 +1,123 @@
+[
+  {
+    "id": "space-types",
+    "category": "Study Spaces",
+    "question_en": "What kinds of study spaces can I book?",
+    "question_zh": "图书馆有哪些可以预约的学习空间？",
+    "answer_en": "There are four types: reading seats for individual study; long-term study seats for long-term exam preparation, booked by the month; group study rooms for group discussion and project work; and multimedia rooms or lecture halls for lectures and training, which require an application.",
+    "answer_zh": "共四类：阅览座位，用于个人自习；长期学习座位，用于长期备考，按月预约；小组研讨间，用于小组讨论和项目工作；多媒体室或报告厅，用于讲座和培训，需另行申请。",
+    "keywords": ["study space", "seat types", "group room", "long-term seat", "multimedia room", "空间", "座位类型", "研讨间", "长期座位", "报告厅"],
+    "source": "§2.1 Space types",
+    "related": ["space-reserve-where", "seat-reserve-rules", "room-reserve"]
+  },
+  {
+    "id": "space-reserve-where",
+    "category": "Study Spaces",
+    "question_en": "Where do I reserve a study space?",
+    "question_zh": "在哪里预约学习空间？",
+    "answer_en": "You can reserve in four ways: the Library homepage under Reader services → Reservation services → Space reservation; the WeChat account Tongji University Library under Common services → Space reservation; the WeChat account Tongji University Library Services under My services → Space reservation; or the reservation system at https://space.tongji.edu.cn/h5/#/home.",
+    "answer_zh": "有四种预约渠道：图书馆主页「读者服务」→「预约服务」→「空间预约」；微信公众号「同济大学图书馆」→「常用服务」→「空间预约」；微信公众号「同济大学图书馆服务」→「我的服务」→「空间预约」；或直接访问预约系统 https://space.tongji.edu.cn/h5/#/home。",
+    "keywords": ["reserve", "booking", "space reservation", "wechat", "system url", "预约", "占座", "座位预约", "公众号", "网址"],
+    "source": "§2.2 Where to reserve",
+    "related": ["seat-reserve-rules", "room-reserve", "seat-longterm"]
+  },
+  {
+    "id": "seat-reserve-rules",
+    "category": "Study Spaces",
+    "question_en": "How do reading seat reservations work?",
+    "question_zh": "阅览座位怎么预约、怎么签到？",
+    "answer_en": "You can reserve a reading seat for today or tomorrow, and booking is open 08:00–22:00 each day. After reserving, check in within 30 minutes by swiping your card or using facial recognition at the gate. If you are already in the Library and reserve a seat for today, the system checks you in automatically. If you reserve for tomorrow, enter and check in by 08:30. After three violations you cannot use the reservation system for seven days.",
+    "answer_zh": "可预约当天或次日的阅览座位，每天 08:00–22:00 开放预约。预约后须在 30 分钟内到闸机刷卡或刷脸签到。如你已在馆内并预约当天座位，系统会自动签到；预约次日座位则须在次日 08:30 前入馆签到。累计三次违约将被停用预约系统 7 天。",
+    "keywords": ["reading seat", "reserve seat", "check in", "30 minutes", "violation", "座位", "签到", "30分钟", "违约", "预约规则"],
+    "source": "§2.3 Reservation rules",
+    "related": ["seat-temp-absence", "seat-end-use", "space-reserve-where"]
+  },
+  {
+    "id": "seat-longterm",
+    "category": "Study Spaces",
+    "question_en": "How do I apply for a long-term study seat?",
+    "question_zh": "长期学习座位怎么申请？",
+    "answer_en": "Reservations for next month open at noon on the second-to-last day of each month. A seat is valid for the current month only and does not renew automatically. If you do not use it for two days in a row, the Library treats it as abandoned and releases it; you then wait 10 days before you can reserve again.",
+    "answer_zh": "下个月的长期座位在每月倒数第二天中午开放预约。座位仅当月有效，不会自动续期。连续两天未使用将被视为放弃并释放，之后需等待 10 天才能再次预约。",
+    "keywords": ["long-term seat", "monthly seat", "exam preparation", "abandoned", "长期座位", "考研", "按月", "包月", "释放"],
+    "source": "§2.3",
+    "related": ["seat-reserve-rules", "space-types"]
+  },
+  {
+    "id": "room-reserve",
+    "category": "Study Spaces",
+    "question_en": "How far in advance can I book a group study room?",
+    "question_zh": "小组研讨间能提前多久预约？",
+    "answer_en": "Group study rooms are open 08:00–22:00 daily, with public holiday hours announced separately. You can reserve a slot up to three days ahead; slots for the fourth day open at 18:00 each day. Each session lasts at least one hour and at most four hours.",
+    "answer_zh": "小组研讨间每天 08:00–22:00 开放，节假日另行通知。最多可提前三天预约，第四天的时段每天 18:00 开放。每次使用时长最短 1 小时、最长 4 小时。",
+    "keywords": ["group study room", "seminar room", "book room", "four hours", "3 days ahead", "研讨间", "小组讨论", "预约时长", "提前几天"],
+    "source": "§2.3",
+    "related": ["room-group-application", "room-rules", "room-violations"]
+  },
+  {
+    "id": "room-group-application",
+    "category": "Study Spaces",
+    "question_en": "My group has more than six people. How do we book a room?",
+    "question_zh": "我们小组超过 6 人，怎么申请研讨间？",
+    "answer_en": "Groups of six or fewer reserve directly in the system at least two days ahead. Groups of more than six must fill in an application form, get it signed and stamped by your school's Party committee or Youth League committee, and upload it at least two days ahead. The Library reviews it within one working day, and an approved form is valid for 14 days.",
+    "answer_zh": "6 人及以下可直接在系统中预约，需提前至少两天。6 人以上须填写申请表，经所在学院党委或团委签字盖章后，提前至少两天上传。图书馆在一个工作日内审核，审核通过后表单 14 天内有效。",
+    "keywords": ["more than six", "group of six", "group booking", "application form", "stamp", "approval", "14 days", "六人以上", "超过六人", "六人", "多人小组", "小组预约", "申请表", "盖章", "审核"],
+    "source": "§2.3 Group size and approval",
+    "related": ["room-reserve", "room-rules"]
+  },
+  {
+    "id": "room-locations",
+    "category": "Study Spaces",
+    "question_en": "Which campus libraries have group study rooms?",
+    "question_zh": "哪些校区有研讨间？",
+    "answer_en": "Group study rooms are available at the Siping Road Campus Library, the Jiading Campus Library, the Hubei Campus Medical Library and the German Library.",
+    "answer_zh": "四平路校区图书馆、嘉定校区图书馆、沪北校区医学图书馆和德文图书馆均设有研讨间。",
+    "keywords": ["which campus", "group room location", "seminar room", "哪些校区", "研讨间位置", "讨论室"],
+    "source": "§2.3",
+    "related": ["room-reserve", "lib-branches"]
+  },
+  {
+    "id": "seat-temp-absence",
+    "category": "Study Spaces",
+    "question_en": "Can I leave my seat for a while without losing it?",
+    "question_zh": "中途离开座位会被收走吗？",
+    "answer_en": "Use Temporary absence. Select it on the seat selection machine or the seat's e-ink screen, then swipe your card. Between 11:00–12:30 and 16:30–18:00 you can leave for up to one hour; at other times up to 30 minutes. If you do not return in time, the system releases your seat and records one violation.",
+    "answer_zh": "请使用「临时离开」功能：在选座机或座位的电子墨水屏上选择临时离开后刷卡。11:00–12:30 和 16:30–18:00 期间最多可离开 1 小时，其他时段最多 30 分钟。未按时返回，系统将释放座位并记一次违约。",
+    "keywords": ["temporary absence", "leave seat", "lunch break", "30 minutes", "one hour", "临时离开", "离开座位", "吃饭", "保留座位"],
+    "source": "§2.4 Check-in and use",
+    "related": ["seat-end-use", "seat-reserve-rules"]
+  },
+  {
+    "id": "seat-end-use",
+    "category": "Study Spaces",
+    "question_en": "How do I end my seat use?",
+    "question_zh": "用完座位怎么结束？",
+    "answer_en": "Select End use on the seat selection machine or the seat's e-ink screen, then swipe your card. If you do not, the system releases your seat and records one violation.",
+    "answer_zh": "在选座机或座位的电子墨水屏上选择「结束使用」，然后刷卡。未结束使用，系统会释放座位并记一次违约。",
+    "keywords": ["end use", "sign out", "leave seat", "结束使用", "用完座位", "刷卡离开"],
+    "source": "§2.4 Check-in and use",
+    "related": ["seat-temp-absence", "seat-reserve-rules"]
+  },
+  {
+    "id": "room-rules",
+    "category": "Study Spaces",
+    "question_en": "What are the rules for using a group study room?",
+    "question_zh": "使用研讨间有哪些规定？",
+    "answer_en": "Rooms are for Tongji readers only, and you swipe your campus card to use one. Use them for study, discussion and project work, not for parties, entertainment or other events. Keep noise down, do not bring food or coloured drinks, and do not cover the glass with posters. Pay for any damage to furniture or equipment, clear your belongings and turn off the lights when you leave, and do not livestream or record without approval from the relevant University department. Everyone in the reservation must swipe a card within 20 minutes after the start time.",
+    "answer_zh": "研讨间仅限同济读者使用，刷卡进入。仅可用于学习、讨论和项目工作，不得用于聚会、娱乐或其他活动。请保持安静，不得携带食物和有色饮料，不得用海报遮挡玻璃。损坏家具设备需赔偿；离开时请带走个人物品并关灯；未经学校相关部门批准不得直播或录像。预约成员须在开始后 20 分钟内全部刷卡。",
+    "keywords": ["room rules", "food", "noise", "20 minutes", "check in", "研讨间规定", "签到", "20分钟", "安静", "食物"],
+    "source": "§2.4 Room use",
+    "related": ["room-violations", "room-reserve", "conduct-rules"]
+  },
+  {
+    "id": "room-violations",
+    "category": "Study Spaces",
+    "question_en": "What are the penalties for study space violations?",
+    "question_zh": "预约违约有什么处罚？",
+    "answer_en": "For reading seats, you get a violation if you miss check-in, do not return from a temporary absence, or leave without selecting End use; after three violations you cannot use the reservation system for seven days. For long-term study seats, two consecutive days of non-use release the seat and you must wait 10 days to reserve again. For group study rooms, failing to cancel or arrive records one violation, and three violations suspend your reservation rights for 30 days; using a room for another purpose can lead to suspension of 30 days to one year.",
+    "answer_zh": "阅览座位：未签到、临时离开未按时返回、未结束使用均记违约，累计三次停用预约系统 7 天。长期学习座位：连续两天未使用即释放，需等 10 天才能再预约。研讨间：未取消且未到场记一次违约，三次违约停用预约权限 30 天；改变用途使用可能被停用 30 天至一年。",
+    "keywords": ["penalty", "violation", "suspension", "30 days", "seven days", "违约处罚", "停用", "30天", "七天", "取消预约"],
+    "source": "§2.5 Violations and limits",
+    "related": ["seat-end-use", "room-rules"]
+  }
+]
