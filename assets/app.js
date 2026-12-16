@@ -100,7 +100,6 @@ const aboutTitle = document.getElementById('aboutTitle');
 const appTitle = document.getElementById('appTitle');
 const appSubtitleText = document.getElementById('appSubtitleText');
 const appEdition = document.getElementById('appEdition');
-const appSubtitle = document.getElementById('appSubtitle');
 const footnote = document.getElementById('footnote');
 
 const saved = localStorage.getItem('tjlib-lang');
@@ -121,7 +120,6 @@ function applyChrome() {
   appTitle.textContent = dict.title;
   appSubtitleText.textContent = dict.subtitle;
   appEdition.textContent = dict.edition;
-  appSubtitle.textContent = dict.subtitle;
   input.placeholder = dict.placeholder;
   document.getElementById('inputLabel').textContent = dict.inputLabel;
   sendBtn.setAttribute('aria-label', dict.send);
