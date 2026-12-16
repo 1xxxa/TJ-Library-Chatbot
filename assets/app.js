@@ -25,6 +25,7 @@ const QUICK_IDS = [
 const I18N = {
   en: {
     title: 'Tongji University Library',
+    edition: '(student-built)',
     subtitle: 'Library Assistant for International Students',
     welcomeTitle: 'Hello! I can help you with the library.',
     welcomeText: 'Ask about opening hours, borrowing, study seats, databases, printing, or anything else in the library guide.',
@@ -55,6 +56,7 @@ const I18N = {
   },
   zh: {
     title: '同济大学图书馆',
+    edition: '（学生自制版）',
     subtitle: '留学生图书馆助手',
     welcomeTitle: '你好，我可以帮你了解图书馆。',
     welcomeText: '可以问开放时间、借阅规则、座位预约、数据库、打印等手册里的问题。',
@@ -95,7 +97,8 @@ const aboutDialog = document.getElementById('about');
 const aboutClose = document.getElementById('aboutClose');
 const aboutBody = document.getElementById('aboutBody');
 const aboutTitle = document.getElementById('aboutTitle');
-const appTitle = document.getElementById('appTitle');
+const appName = document.getElementById('appName');
+const appEdition = document.getElementById('appEdition');
 const appSubtitle = document.getElementById('appSubtitle');
 const footnote = document.getElementById('footnote');
 
@@ -114,7 +117,8 @@ const t = (key) => I18N[lang][key];
 function applyChrome() {
   const dict = I18N[lang];
   document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
-  appTitle.textContent = dict.title;
+  appName.textContent = dict.title;
+  appEdition.textContent = dict.edition;
   appSubtitle.textContent = dict.subtitle;
   input.placeholder = dict.placeholder;
   document.getElementById('inputLabel').textContent = dict.inputLabel;
